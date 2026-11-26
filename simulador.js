@@ -195,6 +195,7 @@ function campoSituacao(c) {
 function campoCondicaoHtml(c) {
   const d = el('div', 'campo');
   d.appendChild(el('label', 'pergunta', c.pergunta));
+  if (c.teste.nota) d.appendChild(el('p', 'nota-campo', c.teste.nota));
   // O `motivo` continua sendo calculado — é ele que põe esta pergunta antes do
   // campo de área —, mas não se exibe (item 9 do backlog).
   const porValor = {};
